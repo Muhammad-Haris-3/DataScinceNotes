@@ -1,0 +1,13 @@
+# 1. Heavy Environment Folders (Upload nahi karne)
+venv/
+anaconda_projects/
+.ipynb_checkpoints/
+
+# 2. Temporary/Swap files
+*.swp
+
+# 3. Data Files (CSV files code nahi hotin, inhein ignore karo)
+*.csv
+
+# 4. Personal Pictures (Code repo mein apni pic nahi dalte)
+Haris_Pic.jpg

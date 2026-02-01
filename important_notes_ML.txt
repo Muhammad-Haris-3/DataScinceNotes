@@ -1,0 +1,10 @@
+item_price_df=pd.DataFrame(
+    {
+        "item1":[11], # item1 item2 and item3 are column name and known as keys and 11 12 13 are values
+        "item2":[12],
+        "item3":[13]
+    },
+    index=["item_price"] # row name
+)
+
+item_price_df
